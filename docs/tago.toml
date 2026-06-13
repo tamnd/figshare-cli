@@ -1,0 +1,10 @@
+title       = "figshare"
+baseURL     = "https://figshare-cli.tamnd.com/"
+description = "Browse academic research outputs on Figshare"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/figshare-cli"
